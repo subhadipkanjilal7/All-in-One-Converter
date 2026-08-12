@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "converter"
+version = "0.1.0"
+description = "All-in-one document/image converter (Python + PyQt)"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [ { name = "Ronnie" } ]
+license = { text = "MIT" }
+
+dependencies = [
+    "python-docx",
+    "openpyxl",
+    "pandas",
+    "pytesseract",
+    "Pillow",
+    "reportlab",
+    "PyPDF2",
+]
+
+[project.optional-dependencies]
+gui = ["PyQt6"]
+full = ["docx2pdf", "opencv-python", "pdfplumber"]
+
+[tool.setuptools]
+packages = ["src"]

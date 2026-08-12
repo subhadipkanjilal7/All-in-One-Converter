@@ -1,0 +1,11 @@
+PyQt6
+python-docx
+openpyxl
+pandas
+pytesseract
+Pillow
+reportlab
+pdfplumber
+PyPDF2
+docx2pdf
+opencv-python
